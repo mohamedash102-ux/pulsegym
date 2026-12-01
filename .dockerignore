@@ -1,0 +1,6 @@
+tests
+check.py
+README.md
+__pycache__
+*.db*
+.git
